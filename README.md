@@ -1,8 +1,8 @@
 # Agent Skills
 
-Two small, battle-tested skills for AI agents (Claude Code, Codex, and other
+Small, battle-tested skills for AI agents (Claude Code, Codex, and other
 agents that read `SKILL.md` files). Each one exists because skipping it cost
-real money.
+real money or real time.
 
 ## Skills
 
@@ -30,6 +30,45 @@ This skill makes the agent check the exact variant is sold, surface minimums
 and lock-ins, use account-specific pricing, and convert currency once, at a
 current rate.
 
+### research-notebook
+
+![Research Notebook Workflow](docs/research-notebook-workflow.png)
+
+Organize research papers and notes with any AI assistant — summarize, compare,
+quiz, and generate slides. Model-agnostic: Gemini Notebook, NotebookLM,
+ChatGPT, Claude, DeepSeek, or any model with document upload.
+
+One topic at a time. Extract question, method, results, limitations with exact
+numbers. Cross-compare papers in a table. Generate self-test questions with
+answers kept separate. Outline slides one idea at a time. Track DOI/source for
+every claim. Never fabricate contents or citations.
+
+### ai-coding-workflow
+
+![AI Coding Workflow](docs/ai-coding-workflow.png)
+
+AI-assisted coding with any agent — Claude Code, Codex, Antigravity, Cursor,
+Gemini. Plan before code, small diffs, test-driven loop, multi-agent
+orchestration, sketch-to-app, MCP tools, AI code review, debugging workflow.
+Never commit code you have not read; never let the agent invent APIs.
+
+### ai-office-workflow
+
+![AI Office Workflow](docs/ai-office-workflow.png)
+
+AI office productivity with any assistant — Gemini, ChatGPT, Claude, Copilot.
+Email triage and drafting, meeting notes and follow-ups, spreadsheet analysis,
+document drafting, subscription audit, calendar prep. Drafts stay drafts until
+a human sends them.
+
+### ai-travel-planner
+
+![AI Travel Planner](docs/ai-travel-planner.png)
+
+AI travel planning with any assistant: itinerary from scattered ideas, flight
+price tracking, maps and local search, budget comparison, packing, translation
+on the go. Live prices and hours verified, never invented.
+
 ## Install
 
 Copy a skill folder into your agent's skills directory, e.g.:
@@ -37,6 +76,10 @@ Copy a skill folder into your agent's skills directory, e.g.:
 ```bash
 cp -r skills/trial-entitlement-check ~/.claude/skills/
 cp -r skills/cheapest-by-total-spend ~/.claude/skills/
+cp -r skills/research-notebook ~/.claude/skills/
+cp -r skills/ai-coding-workflow ~/.claude/skills/
+cp -r skills/ai-office-workflow ~/.claude/skills/
+cp -r skills/ai-travel-planner ~/.claude/skills/
 ```
 
 The agent reads the `name` and `description` in each `SKILL.md` frontmatter
