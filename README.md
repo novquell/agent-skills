@@ -6,6 +6,19 @@ real money or real time.
 
 ## Skills
 
+### polish-chinese-thesis
+
+![Polish Chinese Thesis](skills/polish-chinese-thesis/assets/cover.png)
+
+Polish Chinese academic papers, especially engineering theses, with any AI
+assistant. Facts and argument boundaries first, clarity second, author voice
+third. Numbers, conditions, negations and claim strength stay exactly where
+they were. Light edit, standard polish, condense, deep rewrite, or follow
+supervisor comments; contradictions are flagged for the author, never
+silently resolved. Ships with a terminology reference, worked examples, and
+a ready-to-upload `.skill` package. See the
+[skill README](skills/polish-chinese-thesis/README.md) (Chinese).
+
 ### research-notebook
 
 ![Research Notebook Workflow](docs/research-notebook-workflow.png)
@@ -74,6 +87,7 @@ current rate.
 Copy a skill folder into your agent's skills directory, e.g.:
 
 ```bash
+cp -r skills/polish-chinese-thesis ~/.claude/skills/
 cp -r skills/research-notebook ~/.claude/skills/
 cp -r skills/ai-coding-workflow ~/.claude/skills/
 cp -r skills/ai-office-workflow ~/.claude/skills/
